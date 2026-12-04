@@ -14,7 +14,7 @@
         "web-push": "^3.6.7",
       },
       "devDependencies": {
-        "@autonomos/cli": "^0.8.5",
+        "@autonomos/cli": "^0.9.0",
         "@types/bun": "latest",
       },
       "peerDependencies": {
@@ -23,9 +23,9 @@
     },
   },
   "packages": {
-    "@autonomos/cli": ["@autonomos/cli@0.8.5", "", { "dependencies": { "@autonomos/core": "0.8.5", "@inquirer/prompts": "^7.0.0", "commander": "^14.0.2", "picocolors": "1.1.1" }, "bin": { "autonomos": "dist/index.mjs" } }, "sha512-4UeATGzozNdpQP2SfekKONDymT6qBmVT0AVPHWyJBgOcM78a22IPyh5bYFak41mH9ykmuK5pzIcrMq1CyWV6FA=="],
+    "@autonomos/cli": ["@autonomos/cli@0.9.0", "", { "dependencies": { "@autonomos/core": "0.9.0", "@inquirer/prompts": "^7.0.0", "commander": "^14.0.2", "picocolors": "1.1.1" }, "bin": { "autonomos": "dist/index.mjs" } }, "sha512-FDEGYhgbsoUh1fxac2U6wH5vdnaBeZPCsxn8ygsXjob5Rm+9hZweMVgLsTywkF6WmSeHNWF5nD3tHdiRoAXysw=="],
 
-    "@autonomos/core": ["@autonomos/core@0.8.5", "", { "dependencies": { "js-yaml": "4.1.0", "zod": "3.24.1" } }, "sha512-A5MYwLB9qJeGMp/GHm2IGlstEwmeK8Bw2nOwZEzAEbzxzS8XNHI7dFe6x9Wg7FeNb4yYjNVcxEJ9QhRHVOHoKA=="],
+    "@autonomos/core": ["@autonomos/core@0.9.0", "", { "dependencies": { "js-yaml": "4.1.0", "zod": "3.24.1" } }, "sha512-rLQJe1jUh7VvcTx4g1rXQHFYYysF53kQHDmh80J+9MKSH0+1dZPctQpj++D/8OzdtQXRjal/MRuXC6qISeXLgg=="],
 
     "@emnapi/runtime": ["@emnapi/runtime@1.11.3", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 

@@ -41,15 +41,11 @@ Rust; sidebar/post/cable remain (see `.autonomos/TASKS.md`).
   runs (thermal/page-cache), never absolute numbers across
   runs. The runner fails closed: a completed run means all
   contracts + write audits passed.
-- **Language:** English for artifacts, French with the user.
-- **Public text:** README, PR bodies, and commit messages go through
-  the `stop-slop` skill before publishing (no adverbs, no em
-  dashes, no vague declaratives, name the actor). Write for a
-  reader with no context: state what the thing is and why it
-  exists before details. State a disclaimer or framing once, not
-  in every text. Self-review before publishing: check every fact
-  (versions, pins, counts, links), check the reproduce steps
-  actually run, and check published docs agree with each other.
+- **Language:** English for internal protocol records (TASKS.md,
+  worklogs, PROTOCOL.md).
+- **Voice:** Read root `PERSONA.md` before writing for people (README
+  files, PR bodies, commit messages, docs, replies, explanatory
+  comments).
 - **Protocol:** Autonomos (`.autonomos/PROTOCOL.md`). TASKS.md owns task
   state; worklog per session work; `/task` plan before code.
 

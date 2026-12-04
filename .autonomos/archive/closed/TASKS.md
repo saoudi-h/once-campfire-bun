@@ -40,3 +40,7 @@
 - [x] **[PERF-12]** Writer group-commit: tried, measured ~0, reverted (`d53a06f`) `Priority: ⚪` `Complexity: M`
 - [x] **[PERF-13]** Consolidation: full 3-rep compare on final code (`a75c019`) `Priority: 🟠` `Complexity: M`
 - [x] **[PERF-14]** Scaling study 1-8 threads + CPU/RAM (`f075370`) `Priority: 🟠` `Complexity: M`
+
+## Closed 2026-12-04
+
+- [x] **[PROTO-01]** Upgrade Autonomos protocol to 0.9.0 and adopt project persona `Priority: 🟠` `Complexity: M` `Completed: 2026-12-04`
